@@ -1,3 +1,5 @@
+
+
 ###                                                    mapbox gl js offline examples
 
 ------
@@ -28,6 +30,8 @@ mapbox-gl-js官方最新示例离线版，提供mapbox-gl-js、示例集、字�
 ```
 http://localhost:8080/mapbox-gl-js-offline-examples/
 ```
+
+The deployment path must be `/mapbox-gl-js-offline-examples` because the examples hard-code that path.
 
 #### statement
 
